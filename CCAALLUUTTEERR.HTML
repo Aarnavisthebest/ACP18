@@ -1,0 +1,40 @@
+<html>
+    <head>
+        <title>Simple Claulator in JS</title>
+    </head>
+    <body>
+        <h1>Simple Claculator in JS</h1>
+           
+                    <h4>Go To <a href="#">code</a> and edit the code so you get answer.</h4>
+                    <p id="demo"></p>
+                    <p id="demo2"></p>
+                    <p id="demo3"></p>
+                    <p id="demo4"></p>
+                    <p id="result"></p>
+
+        <script>    
+                        var v,w,x,y,z;
+                        v = 45;
+                        w = 78;
+                        x = 97;
+                        y = 86;
+
+                        z = v - w - x - y - x; 
+                        document.getElementById("demo").innerHTML = "The Diffrence is: " + z + " The numbers are " + v + " - " + w + " - " + x + " - " + y + " - " + x;
+
+                        z = y * x; 
+                        document.getElementById("demo2").innerHTML = "The Product is: " + z % v +  " <h2> 404 glitch = product is not working try again at a later time</h2>";
+
+                        z = y / x; // Division operator
+                        document.getElementById("demo3").innerHTML = "The Quotient is: " + z ;
+
+                        z = y % x; // Modulus operator
+                        document.getElementById("demo4").innerHTML = "The Remainder is: " + z ;
+
+                        z = y + x; // Addition operator
+                        document.getElementById("result").innerHTML = "The Sum is: " + z ;
+
+
+        </script>
+    </body>
+</html>
